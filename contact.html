@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>FocusFlow</h2>
+</nav>
+
+<section class="page-section">
+    <h1>Register Now</h1>
+
+    <form>
+
+        <label>Full Name</label>
+        <input type="text" required>
+
+        <label>Email</label>
+        <input type="email" required>
+
+        <label>Phone Number</label>
+        <input type="tel" pattern="[0-9]{10}" required>
+
+        <label>Date of Birth</label>
+        <input type="date" required>
+
+        <label>Select Course</label>
+        <select required>
+            <option>BCA</option>
+            <option>B.Tech</option>
+            <option>B.Sc</option>
+        </select>
+
+        <label>Gender</label>
+
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+        <input type="radio" name="gender"> Other
+
+        <br><br>
+
+        <label>Interests</label>
+
+        <input type="checkbox"> Study Tips
+        <input type="checkbox"> Productivity
+        <input type="checkbox"> Updates
+
+        <br><br>
+
+        <label>Message</label>
+        <textarea rows="5"></textarea>
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 FocusFlow</p>
+</footer>
+
+</body>
+</html>
